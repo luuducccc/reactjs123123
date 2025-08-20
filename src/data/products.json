@@ -1,0 +1,523 @@
+{
+  "bedroom": [
+    {
+      "id": "bed-001",
+      "name": "Luxury King Platform Bed",
+      "price": 1299,
+      "image": "https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Oak Wood",
+      "brand": "Hudson Premium",
+      "type": "Bed",
+      "description": "Experience ultimate comfort with our luxury king platform bed featuring solid oak construction and premium upholstery.",
+      "rating": 4.8,
+      "reviews": 127,
+      "inStock": true
+    },
+    {
+      "id": "bed-002",
+      "name": "Modern Nightstand Set",
+      "price": 449,
+      "image": "https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2029667/pexels-photo-2029667.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Walnut",
+      "brand": "Hudson Modern",
+      "type": "Nightstand",
+      "description": "Elegant nightstand set with built-in USB charging ports and LED accent lighting for modern convenience.",
+      "rating": 4.6,
+      "reviews": 89,
+      "inStock": true
+    },
+    {
+      "id": "bed-003",
+      "name": "Classic Wardrobe",
+      "price": 899,
+      "image": "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Pine Wood",
+      "brand": "Hudson Classic",
+      "type": "Storage",
+      "description": "Spacious wardrobe with adjustable shelves, full-length mirror, and premium soft-close hinges.",
+      "rating": 4.4,
+      "reviews": 56,
+      "inStock": true
+    },
+    {
+      "id": "bed-004",
+      "name": "Upholstered Queen Bed",
+      "price": 999,
+      "image": "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Fabric",
+      "brand": "Hudson Comfort",
+      "type": "Bed",
+      "description": "Luxuriously upholstered queen bed with tufted headboard and premium fabric finish.",
+      "rating": 4.7,
+      "reviews": 143,
+      "inStock": true
+    },
+    {
+      "id": "bed-005",
+      "name": "Bedroom Dresser",
+      "price": 649,
+      "image": "https://images.pexels.com/photos/2029667/pexels-photo-2029667.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/2029667/pexels-photo-2029667.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Mahogany",
+      "brand": "Hudson Classic",
+      "type": "Storage",
+      "description": "Six-drawer dresser with dovetail construction and antique brass hardware.",
+      "rating": 4.5,
+      "reviews": 78,
+      "inStock": true
+    },
+    {
+      "id": "bed-006",
+      "name": "Vanity Table Set",
+      "price": 549,
+      "image": "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Oak Wood",
+      "brand": "Hudson Premium",
+      "type": "Table",
+      "description": "Elegant vanity table with tri-fold mirror, multiple drawers, and matching stool.",
+      "rating": 4.3,
+      "reviews": 92,
+      "inStock": true
+    }
+  ],
+  "livingRoom": [
+    {
+      "id": "living-001",
+      "name": "Premium Sectional Sofa",
+      "price": 1899,
+      "image": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2079246/pexels-photo-2079246.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Leather",
+      "brand": "Hudson Luxury",
+      "type": "Sofa",
+      "description": "Premium sectional sofa with genuine leather upholstery, built-in reclining, and USB charging ports.",
+      "rating": 4.9,
+      "reviews": 203,
+      "inStock": true
+    },
+    {
+      "id": "living-002",
+      "name": "Glass Coffee Table",
+      "price": 599,
+      "image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Tempered Glass",
+      "brand": "Hudson Modern",
+      "type": "Table",
+      "description": "Elegant tempered glass coffee table with chrome legs and lower storage shelf.",
+      "rating": 4.5,
+      "reviews": 78,
+      "inStock": true
+    },
+    {
+      "id": "living-003",
+      "name": "Entertainment Center",
+      "price": 1199,
+      "image": "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Oak Wood",
+      "brand": "Hudson Premium",
+      "type": "Storage",
+      "description": "Modern entertainment center with cable management, LED lighting, and adjustable shelves.",
+      "rating": 4.7,
+      "reviews": 134,
+      "inStock": true
+    },
+    {
+      "id": "living-004",
+      "name": "Accent Armchair",
+      "price": 749,
+      "image": "https://images.pexels.com/photos/2079246/pexels-photo-2079246.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/2079246/pexels-photo-2079246.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Fabric",
+      "brand": "Hudson Comfort",
+      "type": "Chair",
+      "description": "Stylish accent armchair with high-quality fabric upholstery and solid wood frame.",
+      "rating": 4.6,
+      "reviews": 156,
+      "inStock": true
+    },
+    {
+      "id": "living-005",
+      "name": "Side Table Set",
+      "price": 399,
+      "image": "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Walnut",
+      "brand": "Hudson Modern",
+      "type": "Table",
+      "description": "Set of two matching side tables with drawer storage and modern design.",
+      "rating": 4.4,
+      "reviews": 87,
+      "inStock": true
+    },
+    {
+      "id": "living-006",
+      "name": "Floor Lamp Collection",
+      "price": 299,
+      "image": "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Metal & Fabric",
+      "brand": "Hudson Modern",
+      "type": "Lighting",
+      "description": "Contemporary floor lamp with adjustable height and dimmable LED lighting.",
+      "rating": 4.2,
+      "reviews": 64,
+      "inStock": true
+    }
+  ],
+  "diningRoom": [
+    {
+      "id": "dining-001",
+      "name": "Extendable Dining Table",
+      "price": 1099,
+      "image": "https://images.pexels.com/photos/1395967/pexels-photo-1395967.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1395967/pexels-photo-1395967.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Mahogany",
+      "brand": "Hudson Classic",
+      "type": "Table",
+      "description": "Beautiful extendable dining table that seats 6-8 people comfortably with smooth extension mechanism.",
+      "rating": 4.6,
+      "reviews": 92,
+      "inStock": true
+    },
+    {
+      "id": "dining-002",
+      "name": "Upholstered Dining Chairs",
+      "price": 299,
+      "image": "https://images.pexels.com/photos/2079246/pexels-photo-2079246.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/2079246/pexels-photo-2079246.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Fabric",
+      "brand": "Hudson Comfort",
+      "type": "Chair",
+      "description": "Comfortable upholstered dining chairs with ergonomic design and premium fabric. Set of 4.",
+      "rating": 4.4,
+      "reviews": 67,
+      "inStock": true
+    },
+    {
+      "id": "dining-003",
+      "name": "Buffet Sideboard",
+      "price": 799,
+      "image": "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Walnut",
+      "brand": "Hudson Premium",
+      "type": "Storage",
+      "description": "Elegant buffet sideboard with wine storage, serving surface, and soft-close drawers.",
+      "rating": 4.5,
+      "reviews": 43,
+      "inStock": true
+    },
+    {
+      "id": "dining-004",
+      "name": "Round Dining Table",
+      "price": 849,
+      "image": "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2029667/pexels-photo-2029667.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Oak Wood",
+      "brand": "Hudson Classic",
+      "type": "Table",
+      "description": "Classic round dining table perfect for intimate dining, seats 4-6 people comfortably.",
+      "rating": 4.7,
+      "reviews": 118,
+      "inStock": true
+    },
+    {
+      "id": "dining-005",
+      "name": "Bar Cart",
+      "price": 449,
+      "image": "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Metal & Glass",
+      "brand": "Hudson Modern",
+      "type": "Storage",
+      "description": "Stylish bar cart with glass shelves, wine storage, and smooth-rolling wheels.",
+      "rating": 4.3,
+      "reviews": 75,
+      "inStock": true
+    },
+    {
+      "id": "dining-006",
+      "name": "China Cabinet",
+      "price": 1299,
+      "image": "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Mahogany",
+      "brand": "Hudson Premium",
+      "type": "Storage",
+      "description": "Traditional china cabinet with glass doors, interior lighting, and adjustable shelves.",
+      "rating": 4.8,
+      "reviews": 52,
+      "inStock": true
+    }
+  ],
+  "homeOffice": [
+    {
+      "id": "office-001",
+      "name": "Executive Desk",
+      "price": 999,
+      "image": "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Oak Wood",
+      "brand": "Hudson Professional",
+      "type": "Desk",
+      "description": "Spacious executive desk with built-in file drawers, cable management, and leather writing pad.",
+      "rating": 4.7,
+      "reviews": 156,
+      "inStock": true
+    },
+    {
+      "id": "office-002",
+      "name": "Ergonomic Office Chair",
+      "price": 599,
+      "image": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Mesh & Leather",
+      "brand": "Hudson Ergonomic",
+      "type": "Chair",
+      "description": "Premium ergonomic office chair with lumbar support, adjustable height, and breathable mesh back.",
+      "rating": 4.8,
+      "reviews": 234,
+      "inStock": true
+    },
+    {
+      "id": "office-003",
+      "name": "Bookshelf Unit",
+      "price": 449,
+      "image": "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Pine Wood",
+      "brand": "Hudson Storage",
+      "type": "Storage",
+      "description": "Five-tier bookshelf unit with adjustable shelves for optimal organization and display.",
+      "rating": 4.3,
+      "reviews": 87,
+      "inStock": true
+    },
+    {
+      "id": "office-004",
+      "name": "Standing Desk",
+      "price": 799,
+      "image": "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2079246/pexels-photo-2079246.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Walnut",
+      "brand": "Hudson Ergonomic",
+      "type": "Desk",
+      "description": "Height-adjustable standing desk with electric motor and memory presets for optimal ergonomics.",
+      "rating": 4.6,
+      "reviews": 189,
+      "inStock": true
+    },
+    {
+      "id": "office-005",
+      "name": "Filing Cabinet",
+      "price": 349,
+      "image": "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Metal",
+      "brand": "Hudson Professional",
+      "type": "Storage",
+      "description": "Secure 4-drawer filing cabinet with lock system and full-extension drawer slides.",
+      "rating": 4.4,
+      "reviews": 96,
+      "inStock": true
+    },
+    {
+      "id": "office-006",
+      "name": "Conference Table",
+      "price": 1499,
+      "image": "https://images.pexels.com/photos/1395967/pexels-photo-1395967.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1395967/pexels-photo-1395967.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Mahogany",
+      "brand": "Hudson Professional",
+      "type": "Table",
+      "description": "Large conference table with built-in power outlets and cable management for 8-10 people.",
+      "rating": 4.9,
+      "reviews": 73,
+      "inStock": true
+    }
+  ],
+  "outdoor": [
+    {
+      "id": "outdoor-001",
+      "name": "Patio Dining Set",
+      "price": 1399,
+      "image": "https://images.pexels.com/photos/1395967/pexels-photo-1395967.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1395967/pexels-photo-1395967.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Teak Wood",
+      "brand": "Hudson Outdoor",
+      "type": "Dining Set",
+      "description": "Weather-resistant teak dining set with table and 6 chairs. Perfect for outdoor entertaining.",
+      "rating": 4.6,
+      "reviews": 94,
+      "inStock": true
+    },
+    {
+      "id": "outdoor-002",
+      "name": "Outdoor Lounge Chairs",
+      "price": 699,
+      "image": "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/276583/pexels-photo-276583.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1350789/pexels-photo-1350789.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Aluminum",
+      "brand": "Hudson Outdoor",
+      "type": "Chair",
+      "description": "Comfortable aluminum lounge chairs with weather-resistant cushions and adjustable backs. Set of 2.",
+      "rating": 4.4,
+      "reviews": 76,
+      "inStock": true
+    },
+    {
+      "id": "outdoor-003",
+      "name": "Garden Umbrella",
+      "price": 299,
+      "image": "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/2062431/pexels-photo-2062431.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1148955/pexels-photo-1148955.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Fabric & Aluminum",
+      "brand": "Hudson Outdoor",
+      "type": "Umbrella",
+      "description": "Large 9-foot garden umbrella with UV protection, tilt mechanism, and wind-resistant design.",
+      "rating": 4.2,
+      "reviews": 54,
+      "inStock": true
+    },
+    {
+      "id": "outdoor-004",
+      "name": "Outdoor Sectional Sofa",
+      "price": 1899,
+      "image": "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/6782567/pexels-photo-6782567.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/2079246/pexels-photo-2079246.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Wicker & Fabric",
+      "brand": "Hudson Outdoor",
+      "type": "Sofa",
+      "description": "Luxury outdoor sectional sofa with all-weather wicker and fade-resistant cushions.",
+      "rating": 4.7,
+      "reviews": 128,
+      "inStock": true
+    },
+    {
+      "id": "outdoor-005",
+      "name": "Fire Pit Table",
+      "price": 899,
+      "image": "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1571460/pexels-photo-1571460.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/1743229/pexels-photo-1743229.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Steel & Stone",
+      "brand": "Hudson Outdoor",
+      "type": "Table",
+      "description": "Elegant fire pit table with natural stone top and propane gas system for year-round enjoyment.",
+      "rating": 4.5,
+      "reviews": 67,
+      "inStock": true
+    },
+    {
+      "id": "outdoor-006",
+      "name": "Garden Bench",
+      "price": 449,
+      "image": "https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg?auto=compress&cs=tinysrgb&w=400",
+      "images": [
+        "https://images.pexels.com/photos/1648776/pexels-photo-1648776.jpeg?auto=compress&cs=tinysrgb&w=800",
+        "https://images.pexels.com/photos/271816/pexels-photo-271816.jpeg?auto=compress&cs=tinysrgb&w=800"
+      ],
+      "material": "Teak Wood",
+      "brand": "Hudson Outdoor",
+      "type": "Chair",
+      "description": "Classic teak garden bench with curved back design and weather-resistant finish.",
+      "rating": 4.3,
+      "reviews": 89,
+      "inStock": true
+    }
+  ]
+}
